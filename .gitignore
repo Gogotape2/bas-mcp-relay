@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runtime/
+relay-settings.json
+*.bak-*
+*.stdout.log
+*.stderr.log
+backups/
+*.zip
+.env
+.env.*
+!.env.example
+/.codex/
+/.agents/
+/AGENTS.md
